@@ -235,6 +235,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0412-fizz-buzz](https://github.com/Azinks/Leet-Hustling/tree/main/0412-fizz-buzz/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Azinks/Leet-Hustling/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0486-predict-the-winner](https://github.com/Azinks/Leet-Hustling/tree/main/0486-predict-the-winner/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Azinks/Leet-Hustling/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0877-stone-game](https://github.com/Azinks/Leet-Hustling/tree/main/0877-stone-game/) | Medium |
 | [0887-super-egg-drop](https://github.com/Azinks/Leet-Hustling/tree/main/0887-super-egg-drop/) | Hard |
 | [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/Azinks/Leet-Hustling/tree/main/1884-egg-drop-with-2-eggs-and-n-floors/) | Medium |
@@ -263,6 +264,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Azinks/Leet-Hustling/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Azinks/Leet-Hustling/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Azinks/Leet-Hustling/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 ## Minimax
@@ -383,6 +385,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Azinks/Leet-Hustling/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Azinks/Leet-Hustling/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0669-trim-a-binary-search-tree](https://github.com/Azinks/Leet-Hustling/tree/main/0669-trim-a-binary-search-tree/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Azinks/Leet-Hustling/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0687-longest-univalue-path](https://github.com/Azinks/Leet-Hustling/tree/main/0687-longest-univalue-path/) | Medium |
 | [0814-binary-tree-pruning](https://github.com/Azinks/Leet-Hustling/tree/main/0814-binary-tree-pruning/) | Medium |
 | [1080-insufficient-nodes-in-root-to-leaf-paths](https://github.com/Azinks/Leet-Hustling/tree/main/1080-insufficient-nodes-in-root-to-leaf-paths/) | Medium |
@@ -408,6 +411,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0513-find-bottom-left-tree-value](https://github.com/Azinks/Leet-Hustling/tree/main/0513-find-bottom-left-tree-value/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Azinks/Leet-Hustling/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Azinks/Leet-Hustling/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/Azinks/Leet-Hustling/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Azinks/Leet-Hustling/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/Azinks/Leet-Hustling/tree/main/1261-find-elements-in-a-contaminated-binary-tree/) | Medium |
 | [1302-deepest-leaves-sum](https://github.com/Azinks/Leet-Hustling/tree/main/1302-deepest-leaves-sum/) | Medium |
