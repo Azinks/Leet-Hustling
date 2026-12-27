@@ -19,6 +19,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0879-profitable-schemes](https://github.com/Azinks/Leet-Hustling/tree/main/0879-profitable-schemes/) | Hard |
 | [0978-longest-turbulent-subarray](https://github.com/Azinks/Leet-Hustling/tree/main/0978-longest-turbulent-subarray/) | Medium |
 | [1027-longest-arithmetic-subsequence](https://github.com/Azinks/Leet-Hustling/tree/main/1027-longest-arithmetic-subsequence/) | Medium |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/Azinks/Leet-Hustling/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/Azinks/Leet-Hustling/tree/main/1326-minimum-number-of-taps-to-open-to-water-a-garden/) | Hard |
 | [1335-minimum-difficulty-of-a-job-schedule](https://github.com/Azinks/Leet-Hustling/tree/main/1335-minimum-difficulty-of-a-job-schedule/) | Hard |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Azinks/Leet-Hustling/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -184,6 +185,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0978-longest-turbulent-subarray](https://github.com/Azinks/Leet-Hustling/tree/main/0978-longest-turbulent-subarray/) | Medium |
 | [1027-longest-arithmetic-subsequence](https://github.com/Azinks/Leet-Hustling/tree/main/1027-longest-arithmetic-subsequence/) | Medium |
 | [1269-number-of-ways-to-stay-in-the-same-place-after-some-steps](https://github.com/Azinks/Leet-Hustling/tree/main/1269-number-of-ways-to-stay-in-the-same-place-after-some-steps/) | Hard |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/Azinks/Leet-Hustling/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/Azinks/Leet-Hustling/tree/main/1326-minimum-number-of-taps-to-open-to-water-a-garden/) | Hard |
 | [1335-minimum-difficulty-of-a-job-schedule](https://github.com/Azinks/Leet-Hustling/tree/main/1335-minimum-difficulty-of-a-job-schedule/) | Hard |
 | [1411-number-of-ways-to-paint-n-3-grid](https://github.com/Azinks/Leet-Hustling/tree/main/1411-number-of-ways-to-paint-n-3-grid/) | Hard |
@@ -254,6 +256,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Azinks/Leet-Hustling/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0741-cherry-pickup](https://github.com/Azinks/Leet-Hustling/tree/main/0741-cherry-pickup/) | Hard |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/Azinks/Leet-Hustling/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1463-cherry-pickup-ii](https://github.com/Azinks/Leet-Hustling/tree/main/1463-cherry-pickup-ii/) | Hard |
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/Azinks/Leet-Hustling/tree/main/1594-maximum-non-negative-product-in-a-matrix/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/Azinks/Leet-Hustling/tree/main/1992-find-all-groups-of-farmland/) | Medium |
