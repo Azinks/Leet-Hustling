@@ -59,6 +59,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Azinks/Leet-Hustling/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Azinks/Leet-Hustling/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/Azinks/Leet-Hustling/tree/main/3903-smallest-stable-index-i/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Azinks/Leet-Hustling/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -167,6 +168,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2222-number-of-ways-to-select-buildings](https://github.com/Azinks/Leet-Hustling/tree/main/2222-number-of-ways-to-select-buildings/) | Medium |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Azinks/Leet-Hustling/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/Azinks/Leet-Hustling/tree/main/3903-smallest-stable-index-i/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Azinks/Leet-Hustling/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
