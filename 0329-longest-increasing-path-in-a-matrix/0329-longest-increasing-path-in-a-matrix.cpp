@@ -27,11 +27,11 @@ public:
             dfs(matrix , i , j , n , m , 0 , dp);
         }
        }
-       for(int i = 0 ; i < n ; i++){
-        for(int j = 0 ; j < m ; j++){
-            cout<<dp[i][j]<<" "<<i<<j<<endl;
-        }
-       }
+    //    for(int i = 0 ; i < n ; i++){
+    //     for(int j = 0 ; j < m ; j++){
+    //         cout<<dp[i][j]<<" "<<i<<j<<endl;
+    //     }
+    //    }
        return res; 
     }
 };
